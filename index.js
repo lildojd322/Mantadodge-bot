@@ -2,21 +2,18 @@ const { Bot } = require("grammy")
 
 const bot = new Bot(process.env.TELEGRAM_BOT_TOKEN)
 
-
 const getRandomItem = (items) => items[Math.floor(Math.random() * items.length)]
 
-
-
 const successMantaPool = [
-    { name: "techies", weight: 50 },
-    { name: "marci", weight: 25 },
-    { name: "monkeyking", weight: 10 },
-    { name: "lina", weight: 5 },
-    { name: "lion", weight: 4 },
-    { name: "slardar", weight: 3 },
-    { name: "od", weight: 1.5 },
-    { name: "magnus", weight: 1 },
-    { name: "axe", weight: 0.5 },
+    "techies",
+    "marci",
+    "monkeyking",
+    "lina",
+    "lion",
+    "slardar",
+    "od",
+    "magnus",
+    "axe",
 ]
 
 const unsuccessfulMantaPool = [
@@ -26,52 +23,48 @@ const unsuccessfulMantaPool = [
     "lion_fail",
     "slardar_fail",
     "marci_fail",
-    "techies_fail",
     "monkeyking_fail",
     "od_fail",
 ]
 
+const gifs = {
+    // success
+    techies: "CgACAgIAAxkBAANzayFXK6Ojy6qcOg-scpTMAnecOi0AAkytAAKiwhBJ51Ji2P6GEyI9BA",
+    marci: "CgACAgIAAxkBAAN9ayFXLn9nV25WOCLi-qXjCWPKAAGOAAJRrQACosIQSYpviEvqHhgvPQQ",
+    monkeyking: "CgACAgIAAxkBAAOSayFYGbFo_76QFLMXiDl4TA_xRMMAAmytAAKiwhBJdY-O3XWO8049BA",
+    lina: "CgACAgIAAxkBAAN3ayFXLJHDvjGJi1LDjggc5qn0cv8AAk6tAAKiwhBJifFG8Eo3lHU9BA",
+    lion: "CgACAgIAAxkBAAN5ayFXLTGnR7-hH1G7YSXsLqePVs8AAk-tAAKiwhBJsY_BmRkvw2g9BA",
+    slardar: "CgACAgIAAxkBAANxayFXKwABYirqYPsJpEvxf1VHMpzvAAJLrQACosIQSRI98SWFrhcVPQQ",
+    od: "CgACAgIAAxkBAANvayFXI1sZm4akqTrON98zVpHjRUgAAkqtAAKiwhBJW3Nia-UZZCs9BA",
+    magnus: "CgACAgIAAxkBAAN7ayFXLQPYTbvlBNBXKyscAAFRiIHqAAJQrQACosIQSZDKw0nb7oHgPQQ",
+    axe: "CgACAgIAAxkBAAN1ayFXLN58i5GkTHOMgSqYgXfLjqAAAk2tAAKiwhBJP-wCCrBUARk9BA",
 
-
-function getWeightedRandom(pool) {
-    const totalWeight = pool.reduce((sum, item) => sum + item.weight, 0)
-    let random = Math.random() * totalWeight
-
-    for (const item of pool) {
-        if (random < item.weight) {
-            return item.name
-        }
-        random -= item.weight
-    }
+    // unsuccess
+    axe_fail: "CgACAgIAAxkBAAN_ayFXoJBjVmYXH3WRI6DmxUjQxucAAlqtAAKiwhBJ1ZjKusJL8Jo9BA",
+    lina_fail: "CgACAgIAAxkBAAOBayFXr-Mx7_btFhlwdpUCEhFXtFUAAl2tAAKiwhBJ4-1_1cbhmtA9BA",
+    magnus_fail: "CgACAgIAAxkBAAOMayFX_S5VBSL1YeYrxiePi6aJ4QkAAmitAAKiwhBJOWjbNLuj5eM9BA",
+    lion_fail: "CgACAgIAAxkBAAODayFXr1tEIGiOnJ-hvZriRVzFFRwAAl6tAAKiwhBJtnPug5surBI9BA",
+    slardar_fail: "CgACAgIAAxkBAAOHayFXsOjwbp2a400Ge78SCEMMx0cAAmCtAAKiwhBJe8NQiGU34E09BA",
+    marci_fail: "CgACAgIAAxkBAAOOayFX_6x0RPwBisElgih7b1gV9GEAAmmtAAKiwhBJxnqiyPSQz9U9BA",
+    monkeyking_fail: "CgACAgIAAxkBAAOQayFX_9LPjVvvgKwOwPSo-2C_0SkAAmqtAAKiwhBJqq7yuNbEaaQ9BA",
+    od_fail: "CgACAgIAAxkBAAOFayFXsKYIWlhyJu6TTVRuIM9TIAADX60AAqLCEEmX961tqvQocj0E",
 }
 
 bot.hears(/^\/(manta|mantadodge|манта|мантадодж)(@\w+)?$/i, async (ctx) => {
-
     const isGroup = ctx.chat.type === "group" || ctx.chat.type === "supergroup"
     if (!isGroup) {
         return ctx.reply("только в группах.")
     }
 
-    const replyOptions = {
-        reply_parameters: { message_id: ctx.msg.message_id },
-    }
-
     const isSuccess = Math.random() < 0.5
+    const pool = isSuccess ? successMantaPool : unsuccessfulMantaPool
+    const chosenGif = getRandomItem(pool)
+    const caption = isSuccess ? `мантадодж (${chosenGif})` : `не задоджил (${chosenGif})`
 
-    if (isSuccess) {
-
-        const heroGif = getWeightedRandom(successMantaPool)
-        await ctx.reply(
-            ` мантадодж (${heroGif})`,
-            replyOptions
-        )
-    } else {
-        const failGif = getRandomItem(unsuccessfulMantaPool);
-        await ctx.reply(
-            `не задоджил (${failGif})`,
-            replyOptions
-        )
-    }
+    await ctx.replyWithAnimation(gifs[chosenGif], {
+        caption,
+        reply_parameters: { message_id: ctx.msg.message_id },
+    })
 })
 
 bot.catch((err) => {
