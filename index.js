@@ -59,7 +59,7 @@ bot.hears(/^\/(manta|mantadodge|манта|мантадодж)(@\w+)?$/i, async 
     const isSuccess = Math.random() < 0.5
     const pool = isSuccess ? successMantaPool : unsuccessfulMantaPool
     const chosenGif = getRandomItem(pool)
-    const caption = isSuccess ? `мантадодж (${chosenGif})` : `не задоджил (${chosenGif})`
+    const caption = isSuccess ? `🤑 мантадодж 🤑` : `💀 не задоджил 💀`
 
     await ctx.replyWithAnimation(gifs[chosenGif], {
         caption,
@@ -73,3 +73,12 @@ bot.catch((err) => {
 
 bot.start()
 console.log("Бот запущен...")
+
+
+
+const http = require("http")
+
+http.createServer((req, res) => {
+    res.writeHead(200)
+    res.end("Bot is alive")
+}).listen(process.env.PORT || 3000, "0.0.0.0")
