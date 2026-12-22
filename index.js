@@ -51,46 +51,42 @@ const gifs = {
     marci: "CgACAgIAAxkBAAN9ayFXLn9nV25WOCLi-qXjCWPKAAGOAAJRrQACosIQSYpviEvqHhgvPQQ",
     monkeyking: "CgACAgIAAxkBAAOSayFYGbFo_76QFLMXiDl4TA_xRMMAAmytAAKiwhBJdY-O3XWO8049BA",
     lina: "CgACAgIAAxkBAAN3ayFXLJHDvjGJi1LDjggc5qn0cv8AAk6tAAKiwhBJifFG8Eo3lHU9BA",
-    lina2: "",
+    lina2: "CgACAgIAAxkBAAIBe2sq4hOG6AABHjUP81lq48OH8oNd2gACFLQAAqKrWUlmkNJ2cTszdD0E",
     lion: "CgACAgIAAxkBAAN5ayFXLTGnR7-hH1G7YSXsLqePVs8AAk-tAAKiwhBJsY_BmRkvw2g9BA",
-    lion2: "",
+    lion2: "CgACAgIAAxkBAAIBh2sq4nDZ2Q7i4tavebtZqBIgmv50AAIctAACoqtZSd0PwpElW1_FPQQ",
     slardar: "CgACAgIAAxkBAANxayFXKwABYirqYPsJpEvxf1VHMpzvAAJLrQACosIQSRI98SWFrhcVPQQ",
     od: "CgACAgIAAxkBAANvayFXI1sZm4akqTrON98zVpHjRUgAAkqtAAKiwhBJW3Nia-UZZCs9BA",
     magnus: "CgACAgIAAxkBAAN7ayFXLQPYTbvlBNBXKyscAAFRiIHqAAJQrQACosIQSZDKw0nb7oHgPQQ",
     axe: "CgACAgIAAxkBAAN1ayFXLN58i5GkTHOMgSqYgXfLjqAAAk2tAAKiwhBJP-wCCrBUARk9BA",
-    spiritbreaker: "",
-    dawnbreaker: "",
-    centaur: "",
-    kunkka: "",
-    sven: "",
-    eldertitan: "",
-    earthshaker: "",
+    spiritbreaker: "CgACAgIAAxkBAAIBc2sq4g--z9DziMoIh7-7TPhLPl2iAAIQtAACoqtZSQ036M5exchrPQQ",
+    dawnbreaker: "CgACAgIAAxkBAAIBdWsq4hAdsTigR7RhQCTPlwU8degrAAIRtAACoqtZSX1FzHKz6HCKPQQ",
+    centaur: "CgACAgIAAxkBAAIBd2sq4hHWL7ikkMsAAfdDl3dyL-ZU_wACErQAAqKrWUmGG8QGQekkqT0E",
+    kunkka: "CgACAgIAAxkBAAIBeWsq4hF1Pw77ObVxT4sqznO1Vn4WAAITtAACoqtZSf0FW0UVwVuIPQQ",
+    sven: "CgACAgIAAxkBAAIBhWsq4k047cS8xOUtTkg5EU9lvbJQAAIbtAACoqtZSUIQVYx5wpWUPQQ",
+    eldertitan: "CgACAgIAAxkBAAIBgWsq4hRuJsvf0zfLR3-fug99w7L3AAIXtAACoqtZSfzEwRv48dg4PQQ",
+    earthshaker: "CgACAgIAAxkBAAIBg2sq4hSEz820txTRJZrAqgxhGomhAAIYtAACoqtZSUp9LMJ86QABYD0E",
 
     // unsuccess
     axe_fail: "CgACAgIAAxkBAAN_ayFXoJBjVmYXH3WRI6DmxUjQxucAAlqtAAKiwhBJ1ZjKusJL8Jo9BA",
     lina_fail: "CgACAgIAAxkBAAOBayFXr-Mx7_btFhlwdpUCEhFXtFUAAl2tAAKiwhBJ4-1_1cbhmtA9BA",
-    lina2_fail: "",
+    lina2_fail: "CgACAgIAAxkBAAIBtWsq4qargdhjGvvceV1FDTLDydjAAAI2tAACoqtZSWWQqGNyS-l_PQQ",
     magnus_fail: "CgACAgIAAxkBAAOMayFX_S5VBSL1YeYrxiePi6aJ4QkAAmitAAKiwhBJOWjbNLuj5eM9BA",
     lion_fail: "CgACAgIAAxkBAAODayFXr1tEIGiOnJ-hvZriRVzFFRwAAl6tAAKiwhBJtnPug5surBI9BA",
-    lion2_fail: "",
+    lion2_fail: "CgACAgIAAxkBAAIBt2sq4qfgmHZMUYfpXubcJ7MoWPftAAI4tAACoqtZSWJl-PD23cw9PQQ",
     slardar_fail: "CgACAgIAAxkBAAOHayFXsOjwbp2a400Ge78SCEMMx0cAAmCtAAKiwhBJe8NQiGU34E09BA",
     marci_fail: "CgACAgIAAxkBAAOOayFX_6x0RPwBisElgih7b1gV9GEAAmmtAAKiwhBJxnqiyPSQz9U9BA",
     monkeyking_fail: "CgACAgIAAxkBAAOQayFX_9LPjVvvgKwOwPSo-2C_0SkAAmqtAAKiwhBJqq7yuNbEaaQ9BA",
     od_fail: "CgACAgIAAxkBAAOFayFXsKYIWlhyJu6TTVRuIM9TIAADX60AAqLCEEmX961tqvQocj0E",
-    spiritbreaker_fail: "",
-    dawnbreaker_fail: "",
-    centaur_fail: "",
-    kunkka_fail: "",
-    sven_fail: "",
-    eldertitan_fail: "",
-    earthshaker_fail: "",
+    spiritbreaker_fail: "CgACAgIAAxkBAAIBrWsq4qMIXqsLNXAyLexUFsa_69XkAAIytAACoqtZSUl5xzo7Y836PQQ",
+    dawnbreaker_fail: "CgACAgIAAxkBAAIBr2sq4qQ9LlY1EWUTQoQpwXHqKSnKAAIztAACoqtZSc0ZswtjTlyOPQQ",
+    centaur_fail: "CgACAgIAAxkBAAIBsWsq4qX9Pp8LM11CvoMpl3-Zj1rBAAI0tAACoqtZSTpkfeH6Y11HPQQ",
+    kunkka_fail: "CgACAgIAAxkBAAIBs2sq4qWE7XnbyypvKGB7Rb0yjXEcAAI1tAACoqtZSX1OcO5kI11bPQQ",
+    sven_fail: "CgACAgIAAxkBAAIBwWsq4t6brGqKPQTXpBbIokvP2PW4AAI9tAACoqtZSVReW3h0BW8iPQQ",
+    eldertitan_fail: "CgACAgIAAxkBAAIBv2sq4tKIkMx8aoeOfQvqz9jhM7B2AAI8tAACoqtZSTWr_iapSQ9RPQQ",
+    earthshaker_fail: "CgACAgIAAxkBAAIBvWsq4qj8TVakffS3GZALkQHhT0WmAAI7tAACoqtZSZv74l8WUSsePQQ",
 }
 
 
-bot.chatType("private").on(["message:animation", "message:video"], async (ctx) => {
-    const media = ctx.message.animation || ctx.message.video
-    await ctx.reply(`<code>${media.file_id}</code>`, { parse_mode: "HTML" })
-})
 
 bot.hears(/^\/(manta|mantadodge|манта|мантадодж)(@\w+)?$/i, async (ctx) => {
     const isGroup = ctx.chat.type === "group" || ctx.chat.type === "supergroup"
@@ -129,7 +125,7 @@ async function startBot() {
         if (err.error_code === 409) {
             setTimeout(startBot, 5000)
         } else {
-            console.error("Критическая ошибка:", err.message)
+            console.error("ошибка:", err.message)
             process.exit(1)
         }
     }
