@@ -94,7 +94,7 @@ bot.hears(/^\/(manta|mantadodge|манта|мантадодж)(@\w+)?$/i, async 
         return ctx.reply("только в группах.")
     }
 
-    const isSuccess = Math.random() < 0.5
+    const isSuccess = Math.random() < 0.4
     const pool = isSuccess ? successMantaPool : unsuccessfulMantaPool
     const chosenGif = getRandomItem(pool)
     const caption = isSuccess ? `🤑 мантадодж 🤑` : `💀 не задоджил 💀`
