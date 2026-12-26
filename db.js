@@ -44,5 +44,4 @@ async function updatePlayerStats(chatId, userId, name, isSuccess) {
 module.exports = {
     pool,
     updatePlayerStats,
-    getChatTop,
 }
