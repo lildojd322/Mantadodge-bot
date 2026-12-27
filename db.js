@@ -2,6 +2,8 @@ const { Pool } = require("pg")
 
 const globalForPg = global
 
+const SUCCESS_MMR_CHANGE = 25
+const UNSUCCESS_MMR_CHANGE = -20
 
 const pool =
     globalForPg.pgPool ||
@@ -16,7 +18,7 @@ if (process.env.NODE_ENV !== "production") {
 
 
 async function updatePlayerStats(chatId, userId, name, isSuccess) {
-    const mmrChange = isSuccess ? 25 : -15
+    const mmrChange = isSuccess ? SUCCESS_MMR_CHANGE : UNSUCCESS_MMR_CHANGE
     const winInc = isSuccess ? 1 : 0
     const lossInc = isSuccess ? 0 : 1
 
