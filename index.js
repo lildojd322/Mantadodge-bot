@@ -109,7 +109,7 @@ bot.hears(/^\/(manta|mantadodge|манта|мантадодж)(@\w+)?$/i, async 
 
     cooldowns.set(key, now)
 
-    const isSuccess = Math.random() < 0.5
+    const isSuccess = Math.random() < 0.52
     const pool = isSuccess ? successMantaPool : unsuccessfulMantaPool
     const chosenGif = getRandomItem(pool)
 
